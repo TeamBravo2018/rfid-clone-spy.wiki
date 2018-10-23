@@ -13,3 +13,7 @@ https://git-scm.com/downloads
 3. VCS > Git > Remotes
 
 ![intellij_git_remote](https://user-images.githubusercontent.com/43246330/47388559-6d685900-d70a-11e8-8bed-7a0a40e335f8.png)
+
+4. Add remote repository
+
+![intellij_git_remote_rep](https://user-images.githubusercontent.com/43246330/47388698-c46e2e00-d70a-11e8-922b-5247f7a58196.png)
