@@ -4,7 +4,7 @@
 ### CORE
 Core is the building blocks not specific to any domain or technology, containing generic building blocks like lists, case classes and actors. It will never include technological concepts, e.g. REST or databases.
 
-### DOMAIN
+### DOMAIN(COMMON)
 Domain is where all business logic resides with classes and methods named using the ubiquitous language for the domain. By controlling the domain through the API and putting all business logic into the domain the application becomes portable, all technical bits can be extracted without losing any business logic.
 
 ### NOTIFIER
