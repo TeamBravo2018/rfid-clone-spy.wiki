@@ -5,5 +5,5 @@ https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workf
 
 * `git checkout master`
 * `git pull origin master`
-* `git merge test`
+* `git merge <yourbranchname>`
 * `git push origin master`
