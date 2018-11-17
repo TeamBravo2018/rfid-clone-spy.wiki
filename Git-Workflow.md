@@ -3,7 +3,7 @@ https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workf
 
 ## Merging branch with master:
 
-`git checkout master`
-`git pull origin master`
-`git merge test`
-`git push origin master`
+* `git checkout master`
+* `git pull origin master`
+* `git merge test`
+* `git push origin master`
