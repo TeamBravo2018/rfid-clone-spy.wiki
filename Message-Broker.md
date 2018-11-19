@@ -17,7 +17,7 @@
 2. Click on 'Connect'
 3. Status icon (right-hand side in the toolbar) should change colour to green if the connection is successful. If you cannot connect to the broker, please contact the administrator for AWS account. Please make sure the network you are on is not preventing you from the connection for example a corporate network.
 
-**Publishing and Subscribing to the Messages**
+**Messages Publishing and Subscribing**
 1. Click on 'Subscribe' tab to and enter the message topic and click subscribe
 2. Click on 'Publish' tab and add the same topic name and click 'Publish' button
 3. The message should be visible in the 'Subscribe' tab and be visible in the 'Log' section
